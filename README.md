@@ -20,6 +20,20 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Firebase Setup
+
+1. Create a new Firebase project at [console.firebase.google.com](https://console.firebase.google.com).
+2. Enable **Authentication** and set up **Google Sign-In**.
+3. Enable **Firestore Database** and start in **Production mode**.
+4. Copy your web app configuration keys.
+5. Create a `.env.local` file in the root directory (use `.env.example` as a template).
+6. Paste your configuration keys into `.env.local`.
+7. Deploy Firestore rules:
+   - Install Firebase CLI: `npm install -g firebase-tools`
+   - Login: `firebase login`
+   - Initialize (if needed): `firebase init firestore`
+   - Deploy: `firebase deploy --only firestore:rules`
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
